@@ -1,4 +1,4 @@
-# EXEMPLO VULNERAVEL, somente para estudo. Nao publicar na internet.
+# Exemplo corrigido, somente para estudo.
 import sqlite3
 from flask import Flask, request
 
