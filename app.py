@@ -8,5 +8,5 @@ app = Flask(__name__)
 def usuario():
     nome = request.args.get("nome")
     db = sqlite3.connect("app.db")
-    sql = "SELECT * FROM users WHERE username = '" + nome + "'"
-    return str(db.execute(sql).fetchall())
+    sql = "SELECT * FROM users WHERE username = ?"
+    return str(db.execute(sql, (nome,)).fetchall())
