@@ -1,0 +1,21 @@
+name: Verificar imagem
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  trivy:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        imagem: ["python:3.8-slim", "python:3.13-slim"]
+    steps:
+      - uses: aquasecurity/trivy-action@57a97c7e41536f44adcf59faf14cd94554d91eb0
+        with:
+          image-ref: ${{ matrix.imagem }}
+          severity: CRITICAL,HIGH
+          ignore-unfixed: true
+          exit-code: "1"
