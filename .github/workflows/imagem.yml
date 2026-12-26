@@ -13,7 +13,7 @@ jobs:
       matrix:
         imagem: ["python:3.8-slim", "python:3.13-slim"]
     steps:
-      - uses: aquasecurity/trivy-action@57a97c7e41536f44adcf59faf14cd94554d91eb0
+      - uses: aquasecurity/trivy-action@57a97c7e7821a5776cebc9bb87c984fa69cba8f1
         with:
           image-ref: ${{ matrix.imagem }}
           severity: CRITICAL,HIGH
