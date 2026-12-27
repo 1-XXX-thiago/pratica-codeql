@@ -1,5 +1,3 @@
-# pratica-codeql
-
 Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 
 ## O que foi praticado
@@ -8,6 +6,9 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 - **Dependabot:** abriu 4 alertas para o Flask 0.12.2, resolvidos com um pull request de atualização.
 - **GitHub Actions:** o workflow `sca.yml` verifica as dependências com `pip-audit`.
 - **Proteção de branch:** o merge no `main` exige que essa verificação passe.
+- **Licenças:** verificação das licenças das dependências com `pip-licenses`.
+- **Contêineres:** análise de imagens Python 3.8 e 3.13 com Trivy.
+- **Segredos:** em uma branch de prática, usei um valor falso com GitHub Secrets, que apareceu mascarado (`***`) no log.
 
 ## Teste realizado
 
