@@ -9,6 +9,7 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 - **Licenças:** verificação das licenças das dependências com `pip-licenses`.
 - **Contêineres:** análise de imagens Python 3.8 e 3.13 com Trivy.
 - **Segredos:** em uma branch de prática, usei um valor falso com GitHub Secrets, que apareceu mascarado (`***`) no log.
+- **IaC:** em uma branch de prática, o Trivy detectou um contêiner rodando como root (DS-0002), corrigido com um usuário sem privilégios.
 
 ## Teste realizado
 
