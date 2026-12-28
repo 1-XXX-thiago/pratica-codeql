@@ -13,7 +13,11 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 - **Azure Policy:** restringi regiões, criei uma política que exige a marca `ambiente` e agrupei as duas em uma iniciativa, testando bloqueios e liberações no portal. [Ver a prática](azure-policy/README.md).
 - **Bloqueios de recursos:** testei os tipos Excluir e Somente leitura em um grupo de recursos. [Ver a prática](resource-locks/README.md).
   
-## Teste realizado
+## Testes realizados
 Criei um pull request que voltava ao Flask 0.12.2, que falhou na verificação, teve o merge bloqueado e depois foi fechado.
-
+- **Segredos:** um valor falso apareceu mascarado (`***`) no log.
+- **IaC:** o Trivy reprovou o Dockerfile que rodava como root e aprovou a versão corrigida.
+- **Azure Policy:** o portal bloqueou região não permitida e recurso sem a marca `ambiente`, e aprovou a validação com a configuração correta.
+- **Bloqueios:** o tipo Excluir impediu apagar o grupo, e o Somente leitura impediu criar um recurso nele.
+ 
 > Projeto somente para estudo, não usei em produção.
