@@ -11,8 +11,9 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 - **Segredos:** em uma branch de prática, usei um valor falso com GitHub Secrets, que apareceu mascarado (`***`) no log.
 - **IaC:** em uma branch de prática, o Trivy detectou um contêiner rodando como root (DS-0002), corrigido com um usuário sem privilégios.
 - **Azure Policy:** restringi regiões, criei uma política que exige a marca `ambiente` e agrupei as duas em uma iniciativa, testando bloqueios e liberações no portal. [Ver a prática](azure-policy/README.md).
-## Teste realizado
 - **Bloqueios de recursos:** testei os tipos Excluir e Somente leitura em um grupo de recursos. [Ver a prática](resource-locks/README.md).
+  
+## Teste realizado
 Criei um pull request que voltava ao Flask 0.12.2, que falhou na verificação, teve o merge bloqueado e depois foi fechado.
 
 > Projeto somente para estudo, não usei em produção.
