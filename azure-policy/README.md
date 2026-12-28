@@ -29,3 +29,11 @@ Criei a regra [exigir-tag-ambiente.json](exigir-tag-ambiente.json) e atribuí ao
 
 - **Sem a marca `ambiente`:** validação bloqueada.
 - **Com `ambiente: estudo`:** validação aprovada.
+
+  ## Iniciativa: pratica-iniciativa
+Agrupei duas políticas (Locais permitidos em Canada Central e `exigir-tag-ambiente`) e fiz uma única atribuição a um grupo de recursos.
+
+- **Brazil South, sem marca:** bloqueado.
+- **Canada Central, com `ambiente: estudo`:** validação aprovada após digitar a marca novamente.
+
+**Diagnóstico:** um teste com a marca aparentemente preenchida foi bloqueado. No Erro Bruto, `policyDefinitionReferenceId` mostrou que a regra da marca era a responsável.
