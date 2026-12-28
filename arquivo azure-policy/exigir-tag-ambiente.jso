@@ -1,0 +1,13 @@
+{
+  "mode": "Indexed",
+  "parameters": {},
+  "policyRule": {
+    "if": {
+      "field": "tags['ambiente']",
+      "exists": "false"
+    },
+    "then": {
+      "effect": "deny"
+    }
+  }
+}
