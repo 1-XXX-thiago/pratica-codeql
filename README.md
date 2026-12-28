@@ -14,7 +14,7 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 - **Bloqueios de recursos:** testei os tipos Excluir e Somente leitura em um grupo de recursos. [Ver a prática](resource-locks/README.md).
   
 ## Testes realizados
-Criei um pull request que voltava ao Flask 0.12.2, que falhou na verificação, teve o merge bloqueado e depois foi fechado.
+- **Dependências:** Criei um pull request que voltava ao Flask 0.12.2, que falhou na verificação, teve o merge bloqueado e depois foi fechado.
 - **Segredos:** um valor falso apareceu mascarado (`***`) no log.
 - **IaC:** o Trivy reprovou o Dockerfile que rodava como root e aprovou a versão corrigida.
 - **Azure Policy:** o portal bloqueou região não permitida e recurso sem a marca `ambiente`, e aprovou a validação com a configuração correta.
