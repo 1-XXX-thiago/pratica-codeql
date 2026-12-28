@@ -23,3 +23,9 @@ az policy assignment create \
   --policy e56962a6-4747-49cd-b67b-bf8b01975c4c \
   --params '{"listOfAllowedLocations":{"value":["canadacentral"]}}'
 ```
+
+## Política personalizada: exigir marca
+Criei a regra [exigir-tag-ambiente.json](exigir-tag-ambiente.json) e atribuí ao grupo `pratica-tag`.
+
+- **Sem a marca `ambiente`:** validação bloqueada.
+- **Com `ambiente: estudo`:** validação aprovada.
