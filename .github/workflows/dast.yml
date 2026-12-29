@@ -1,0 +1,19 @@
+name: Pratica DAST
+on:
+  push:
+    branches: [pratica-dast]
+permissions:
+  contents: read
+
+jobs:
+  zap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Testar o app em execucao
+        run: |
+          python3 dast/app.py &
+          sleep 3
+          docker run --rm --network host \
+            ghcr.io/zaproxy/zaproxy:stable \
+            zap-baseline.py -t http://127.0.0.1:8000 -I
