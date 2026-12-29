@@ -12,6 +12,7 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 - **IaC:** em uma branch de prática, o Trivy detectou um contêiner rodando como root (DS-0002), corrigido com um usuário sem privilégios.
 - **Azure Policy:** restringi regiões, criei uma política que exige a marca `ambiente` e agrupei as duas em uma iniciativa, testando bloqueios e liberações no portal. [Ver a prática](azure-policy/README.md).
 - **Bloqueios de recursos:** testei os tipos Excluir e Somente leitura em um grupo de recursos. [Ver a prática](resource-locks/README.md).
+- **Resposta a incidentes:** simulei a contenção de uma conta comprometida no Microsoft Entra ID, com um usuário de teste. [Ver a prática](identity-response/README.md).
   
 ## Testes realizados
 - **Dependências:** Criei um pull request que voltava ao Flask 0.12.2, que falhou na verificação, teve o merge bloqueado e depois foi fechado.
@@ -19,6 +20,7 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 - **IaC:** o Trivy reprovou o Dockerfile que rodava como root e aprovou a versão corrigida.
 - **Azure Policy:** o portal bloqueou região não permitida e recurso sem a marca `ambiente`, e aprovou a validação com a configuração correta.
 - **Bloqueios:** o tipo Excluir impediu apagar o grupo, e o Somente leitura impediu criar um recurso nele.
-- **Resposta a incidentes:** simulei a contenção de uma conta comprometida no Microsoft Entra ID, com um usuário de teste. [Ver a prática](identity-response/README.md).
+- **Identidade:** desabilitei a conta de teste, revoguei as sessões e conferi as ações nos logs de auditoria. A redefinição de senha foi recusada pelo portal.
+  
  
 > Projeto somente para estudo, não usei em produção.
