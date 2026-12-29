@@ -37,3 +37,9 @@ Agrupei duas políticas (Locais permitidos em Canada Central e `exigir-tag-ambie
 - **Canada Central, com `ambiente: estudo`:** validação aprovada após digitar a marca novamente.
 
 **Diagnóstico:** um teste com a marca aparentemente preenchida foi bloqueado. No Erro Bruto, `policyDefinitionReferenceId` mostrou que a regra da marca era a responsável.
+
+## Audit e isenção
+Atribuí a política `auditar-tag-ambiente` ao grupo `pratica-audit`.
+
+- **Audit:** o grupo de segurança sem a marca foi criado e marcado como fora de conformidade.
+- **Isenção (Waiver):** o recurso passou a constar como isento, com data de validade, mas continuou sem a marca.
