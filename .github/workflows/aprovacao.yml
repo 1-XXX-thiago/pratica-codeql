@@ -1,0 +1,12 @@
+name: Pratica de aprovacao
+on:
+  push:
+    branches: [pratica-aprovacao]
+permissions: {}
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment: producao
+    steps:
+      - run: echo "Publicacao simulada aprovada"
