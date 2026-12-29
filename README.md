@@ -13,6 +13,7 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 - **Azure Policy:** restringi regiões, criei uma política que exige a marca `ambiente` e agrupei as duas em uma iniciativa, testando bloqueios e liberações no portal. [Ver a prática](azure-policy/README.md).
 - **Bloqueios de recursos:** testei os tipos Excluir e Somente leitura em um grupo de recursos. [Ver a prática](resource-locks/README.md).
 - **Resposta a incidentes:** simulei a contenção de uma conta comprometida no Microsoft Entra ID, com um usuário de teste. [Ver a prática](identity-response/README.md).
+- **Aprovação de publicação:** criei o ambiente `producao` com revisor obrigatório no GitHub Actions.
   
 ## Testes realizados
 - **Dependências:** Criei um pull request que voltava ao Flask 0.12.2, que falhou na verificação, teve o merge bloqueado e depois foi fechado.
@@ -21,6 +22,8 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 - **Azure Policy:** o portal bloqueou região não permitida e recurso sem a marca `ambiente`, e aprovou a validação com a configuração correta.
 - **Bloqueios:** o tipo Excluir impediu apagar o grupo, e o Somente leitura impediu criar um recurso nele.
 - **Identidade:** desabilitei a conta de teste, revoguei as sessões e conferi as ações nos logs de auditoria. A redefinição de senha foi recusada pelo portal.
+- **Audit e isenção:** um recurso sem a marca foi criado, apareceu fora de conformidade e depois como isento.
+- **Aprovação:** o job só executou após minha aprovação, em uma publicação simulada.
   
  
 > Projeto somente para estudo, não usei em produção.
