@@ -19,5 +19,6 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 - **IaC:** o Trivy reprovou o Dockerfile que rodava como root e aprovou a versão corrigida.
 - **Azure Policy:** o portal bloqueou região não permitida e recurso sem a marca `ambiente`, e aprovou a validação com a configuração correta.
 - **Bloqueios:** o tipo Excluir impediu apagar o grupo, e o Somente leitura impediu criar um recurso nele.
+- **Resposta a incidentes:** simulei a contenção de uma conta comprometida no Microsoft Entra ID, com um usuário de teste. [Ver a prática](identity-response/README.md).
  
 > Projeto somente para estudo, não usei em produção.
