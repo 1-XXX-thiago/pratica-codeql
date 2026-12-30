@@ -45,6 +45,22 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 
 ### Modify: marca adicionada
 ![Marca ambiente no nsg-antigo](imagens/06-modify-marca.png)
+
+### Azure Policy: região bloqueada
+![Região bloqueada pela política](imagens/07-policy-bloqueio.png)
+
+### Bloqueios de recursos
+![Exclusão bloqueada](imagens/08-lock-excluir.png)
+![Grupo somente leitura](imagens/09-lock-somente-leitura.png)
+
+### Audit: recurso fora de conformidade
+![Conformidade da política de auditoria](imagens/10-policy-audit.png)
+
+### Iniciativa: diagnóstico de um bloqueio
+![Bloqueio pela iniciativa](imagens/11-iniciativa-bloqueio.png)
+
+### Identidade: logs de auditoria
+![Ações na conta de teste](imagens/12-identidade-logs.png)
   
  
 > Projeto somente para estudo, não usei em produção.
