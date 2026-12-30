@@ -14,7 +14,8 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 - **Bloqueios de recursos:** testei os tipos Excluir e Somente leitura em um grupo de recursos. [Ver a prática](resource-locks/README.md).
 - **Resposta a incidentes:** simulei a contenção de uma conta comprometida no Microsoft Entra ID, com um usuário de teste. [Ver a prática](identity-response/README.md).
 - **Aprovação de publicação:** criei o ambiente `producao` com revisor obrigatório no GitHub Actions.
-  
+- **DAST:** em uma branch de prática, testei um app em execução com o OWASP ZAP e corrigi cabeçalhos de segurança ausentes.
+- 
 ## Testes realizados
 - **Dependências:** Criei um pull request que voltava ao Flask 0.12.2, que falhou na verificação, teve o merge bloqueado e depois foi fechado.
 - **Segredos:** um valor falso apareceu mascarado (`***`) no log.
@@ -24,6 +25,7 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 - **Identidade:** desabilitei a conta de teste, revoguei as sessões e conferi as ações nos logs de auditoria. A redefinição de senha foi recusada pelo portal.
 - **Audit e isenção:** um recurso sem a marca foi criado, apareceu fora de conformidade e depois como isento.
 - **Aprovação:** o job só executou após minha aprovação, em uma publicação simulada.
+- **DAST:** os avisos do ZAP caíram de 7 para 1, sem falhas. O aviso restante vem do `Cache-Control: no-store`.
   
  
 > Projeto somente para estudo, não usei em produção.
