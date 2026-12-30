@@ -26,6 +26,7 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 - **Audit e isenção:** um recurso sem a marca foi criado, apareceu fora de conformidade e depois como isento.
 - **Aprovação:** o job só executou após minha aprovação, em uma publicação simulada.
 - **DAST:** os avisos do ZAP caíram de 7 para 1, sem falhas. O aviso restante vem do `Cache-Control: no-store`.
+- **Modify:** a política adicionou a marca a um recurso novo e, com uma tarefa de correção, a um recurso já existente.
   
  
 > Projeto somente para estudo, não usei em produção.
