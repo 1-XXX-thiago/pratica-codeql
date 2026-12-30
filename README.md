@@ -28,5 +28,23 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 - **DAST:** os avisos do ZAP caíram de 7 para 1, sem falhas. O aviso restante vem do `Cache-Control: no-store`.
 - **Modify:** a política adicionou a marca a um recurso novo e, com uma tarefa de correção, a um recurso já existente.
   
+## Evidências
+
+### Segredo mascarado
+![Segredo mascarado no log](imagens/01-segredo-mascarado.png)
+
+### Trivy: contêiner como root
+![Alerta DS-0002 do Trivy](imagens/02-trivy-iac.png)
+
+### Aprovação de publicação
+![Job aprovado no ambiente producao](imagens/03-aprovacao.png)
+
+### DAST: antes e depois
+![ZAP com 7 avisos](imagens/04-zap-antes.png)
+![ZAP com 1 aviso](imagens/05-zap-depois.png)
+
+### Modify: marca adicionada
+![Marca ambiente no nsg-antigo](imagens/06-modify-marca.png)
+  
  
 > Projeto somente para estudo, não usei em produção.
