@@ -43,3 +43,9 @@ Atribuí a política `auditar-tag-ambiente` ao grupo `pratica-audit`.
 
 - **Audit:** o grupo de segurança sem a marca foi criado e marcado como fora de conformidade.
 - **Isenção (Waiver):** o recurso passou a constar como isento, com data de validade, mas continuou sem a marca.
+
+## Modify e correção
+Atribuí a política interna de adicionar marca (`ambiente: estudo`) ao grupo `pratica-modify`, com identidade gerenciada.
+
+- **Recurso novo:** recebeu a marca automaticamente na criação.
+- **Recurso antigo:** só foi corrigido após a tarefa de correção.
