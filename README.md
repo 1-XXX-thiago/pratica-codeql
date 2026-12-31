@@ -61,6 +61,9 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 
 ### Identidade: logs de auditoria
 ![Ações na conta de teste](imagens/12-identidade-logs.png)
+
+### CodeQL: injeção de SQL corrigida
+![Alerta de injeção de SQL corrigido](imagens/13-codeql-sql-corrigido.png)
   
  
 > Projeto somente para estudo, não usei em produção.
