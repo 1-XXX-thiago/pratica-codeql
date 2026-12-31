@@ -67,6 +67,9 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 
 ### Dependabot: 4 alertas corrigidos
 ![Alertas do Dependabot fechados](imagens/14-dependabot-fechados.png)
+
+### pip-audit: versão vulnerável reprovada
+![Pull request com Flask 0.12.2 e pip-audit com falha](imagens/15-pip-audit-falhou.png)
   
  
 > Projeto somente para estudo, não usei em produção.
