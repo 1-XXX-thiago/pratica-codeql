@@ -70,6 +70,12 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 
 ### pip-audit: versão vulnerável reprovada
 ![Pull request com Flask 0.12.2 e pip-audit com falha](imagens/15-pip-audit-falhou.png)
+
+### Trivy: análise de imagens
+Pacotes Python com alertas altos nas duas imagens.
+
+![Trivy na imagem python:3.8-slim](imagens/16-trivy-python38.png)
+![Trivy na imagem python:3.13-slim](imagens/17-trivy-python313.png)
   
  
 > Projeto somente para estudo, não usei em produção.
