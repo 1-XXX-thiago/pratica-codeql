@@ -64,6 +64,9 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 
 ### CodeQL: injeção de SQL corrigida
 ![Alerta de injeção de SQL corrigido](imagens/13-codeql-sql-corrigido.png)
+
+### Dependabot: 4 alertas corrigidos
+![Alertas do Dependabot fechados](imagens/14-dependabot-fechados.png)
   
  
 > Projeto somente para estudo, não usei em produção.
