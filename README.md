@@ -15,7 +15,8 @@ Meu Repositório de estudo de segurança no desenvolvimento (DevSecOps).
 - **Resposta a incidentes:** simulei a contenção de uma conta comprometida no Microsoft Entra ID, com um usuário de teste. [Ver a prática](identity-response/README.md).
 - **Aprovação de publicação:** criei o ambiente `producao` com revisor obrigatório no GitHub Actions.
 - **DAST:** em uma branch de prática, testei um app em execução com o OWASP ZAP e corrigi cabeçalhos de segurança ausentes.
-- 
+- **Defender para Nuvem:** analisei as recomendações do CSPM gratuito e configurei notificações de alertas por email, sem ativar planos pagos.
+  
 ## Testes realizados
 - **Dependências:** Criei um pull request que voltava ao Flask 0.12.2, que falhou na verificação, teve o merge bloqueado e depois foi fechado.
 - **Segredos:** um valor falso apareceu mascarado (`***`) no log.
