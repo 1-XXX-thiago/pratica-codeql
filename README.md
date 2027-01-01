@@ -76,6 +76,9 @@ Pacotes Python com alertas altos nas duas imagens.
 
 ![Trivy na imagem python:3.8-slim](imagens/16-trivy-python38.png)
 ![Trivy na imagem python:3.13-slim](imagens/17-trivy-python313.png)
+
+### Licenças: pip-licenses
+![Licenças das dependências do Flask](imagens/18-pip-licenses.png)
   
  
 > Projeto somente para estudo, não usei em produção.
