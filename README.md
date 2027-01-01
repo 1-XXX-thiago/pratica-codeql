@@ -80,6 +80,9 @@ Pacotes Python com alertas altos nas duas imagens.
 
 ### Licenças: pip-licenses
 ![Licenças das dependências do Flask](imagens/18-pip-licenses.png)
+
+### Defender para Nuvem: notificações de alertas
+![Notificações por email configuradas](imagens/19-defender-notificacoes.png)
   
  
 > Projeto somente para estudo, não usei em produção.
